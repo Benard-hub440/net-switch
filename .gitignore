@@ -1,0 +1,7 @@
+config.json
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/

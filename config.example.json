@@ -1,0 +1,16 @@
+{
+  "primary_ssid": "YourPrimaryWiFi",
+  "backup_ssids": ["YourBackupWiFi"],
+  "excluded_ssids": [],
+  "minimum_signal_percent": 25,
+  "monitor_interval_seconds": 15,
+  "failure_threshold": 3,
+  "recovery_successes": 5,
+  "recovery_stability_seconds": 180,
+  "switching_cooldown_seconds": 300,
+  "grace_period_seconds": 30,
+  "connectivity_urls": ["https://www.cloudflare.com/", "https://www.google.com/generate_204"],
+  "notifications": true,
+  "log_file": "logs/guardian.log",
+  "dry_run": true
+}
